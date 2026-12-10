@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Done Lab · What gets measured gets done.</title>
+<meta name="description" content="Done Lab builds AI-powered finance and operations services for growing businesses.">
+<meta name="theme-color" content="#0B0E12">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B0E12'/%3E%3Crect x='7' y='19' width='14' height='2' fill='%2374B4F6'/%3E%3Ccircle cx='23' cy='20' r='3' fill='%2374B4F6'/%3E%3C/svg%3E">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="tr" href="tr/index.html">
+<link rel="preload" href="assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/holding.css">
+</head>
+<body class="home">
+<header class="nav">
+  <div class="wrap">
+    <span class="wordmark" aria-label="Done Lab"><b>Done</b><span>Lab</span></span>
+    <nav class="lang" aria-label="Language"><a href="index.html" aria-current="true" lang="en">EN</a>/<a href="tr/index.html" lang="tr" hreflang="tr">TR</a></nav>
+  </div>
+</header>
+<main>
+<section class="hero" aria-label="Done Lab">
+  <img class="plate plate--tail" alt="" src="assets/convergence.webp">
+  <div class="hero-inner">
+    <div class="wrap"><div class="stack">
+      <p class="label reveal">Launching soon</p>
+      <h1 class="display reveal"><span class="l">What gets measured</span> <span class="l">gets <em>done.</em></span></h1>
+      <p class="sub reveal">Done Lab builds AI-powered finance and operations services for growing businesses.</p>
+      <div class="signed" aria-hidden="true"></div>
+    </div></div>
+  </div>
+  <footer class="foot"><div class="wrap"><a class="mail" href="mailto:info@donelab.ai">info@donelab.ai</a></div></footer>
+</section>
+</main>
+<script src="assets/hero.js"></script>
+<script>
+  DL.mount({
+    plate: { w: 2000, h: 1117, fx: 0.7653, fy: 0.4134, cover: "tl" },
+    layout: function (hero) {
+      var off = function (el) { var x = 0, y = 0; while (el && el !== hero) { x += el.offsetLeft; y += el.offsetTop; el = el.offsetParent; } return { x: x, y: y }; };
+      var c = DL.content(hero), mobile = hero.clientWidth < 900, navB = 72, line = hero.querySelector(".signed"), o = off(line);
+      var copyTop = o.y + 1 - (mobile ? 399 : 392);
+      var tx = Math.round(c.left + c.width * (mobile ? 0.86 : 0.75)), ty = Math.round(navB + Math.max(40, copyTop - navB) * (mobile ? 0.50 : 0.62));
+      line.style.width = Math.max(72, tx - o.x) + "px";
+      return mobile ? { tx: tx, ty: ty, cover: "l", minH: 0.5 } : { tx: tx, ty: ty };
+    }
+  });
+</script>
+</body>
+</html>
